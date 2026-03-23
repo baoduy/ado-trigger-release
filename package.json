@@ -16,11 +16,11 @@
   "devDependencies": {
     "@types/mocha": "^7.0.2",
     "@types/node": "^13.9.2",
-    "azure-pipelines-task-lib": "^2.9.3",
-    "minimist": ">=1.2.5",
-    "mocha": "^7.1.1",
+    "azure-pipelines-task-lib": "^5.2.8",
+    "minimist": ">=1.2.8",
+    "mocha": "^11.7.5",
     "sync-request": "^6.1.0",
-    "tfx-cli": "^0.7.11",
+    "tfx-cli": "^0.23.1",
     "typescript": "3.8.3"
   }
 }
